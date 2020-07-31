@@ -1,0 +1,1 @@
+Curve segments use two additional control points to make a bezier curve. These are very similar to the paths used in other graphics programs.
