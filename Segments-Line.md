@@ -1,0 +1,1 @@
+A Line segment is exactly as it sounds: a straight line connecting its start and end points. No other control points are used.
