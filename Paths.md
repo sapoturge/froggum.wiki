@@ -1,0 +1,2 @@
+Froggum images are built out of a series of shapes, called "Paths". Each path consists of several segments and has a name, fill, and stroke.
+Paths are listed in the sidebar in order (currently the bottom path is shown on the top of the sidebar, but that should be fixed soon.) Paths can also be made invisible using a check button in the sidebar.
